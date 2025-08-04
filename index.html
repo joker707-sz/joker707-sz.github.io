@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>居中的一键签到按钮</title>
+  <style>
+    /* 让页面 body 成为弹性容器，方便居中 */
+    body {
+      /* 设置为弹性布局 */
+      display: flex;
+      /* 水平方向居中（主轴居中） */
+      justify-content: center;
+      /* 垂直方向居中（交叉轴居中） */
+      align-items: center;
+      /* 让 body 占满整个屏幕高度 */
+      min-height: 100vh;
+      /* 去除默认边距 */
+      margin: 0;
+      /* 可选：添加背景色区分页面范围 */
+      background-color: #f5f7fa;
+    }
+
+    /* 按钮样式 */
+    .sign-button {
+      background: linear-gradient(to right, #69c0ff, #2979ff);
+      color: #fff;
+      font-size: 20px;
+      font-weight: bold;
+      border: none;
+      border-radius: 30px;
+      padding: 12px 40px;
+      cursor: pointer;
+      outline: none;
+      /* 可选：添加 hover 效果（鼠标悬停时变化） */
+      transition: transform 0.2s;
+    }
+
+    /* 鼠标悬停时轻微放大按钮 */
+    .sign-button:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <button class="sign-button">一键签到</button>
+</body>
+</html>
